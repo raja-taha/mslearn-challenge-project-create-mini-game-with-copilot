@@ -1,5 +1,7 @@
 import random
 
+import utils.transport
+import utils.session
 def play_round():
     print("Welcome to Rock, Paper, Scissors game!")
     user = input("Choose your weapon: ")
